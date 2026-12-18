@@ -5,7 +5,7 @@ PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=git@github.com:geethanjaliconnects-blip/geethanjali-git1.git
-PKG_SOURCE_DATE:=2026-12-11
+PKG_SOURCE_DATE:=2026-12-18-1
 PKG_SOURCE_VERSION:=7ef4ba5c14fa83d605b9b0f4a5e24a124fa091a1
 PKG_MIRROR_HASH:=skip
 
